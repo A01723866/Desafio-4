@@ -1,0 +1,53 @@
+{
+    // Abre la carpeta D4 en VS Code y elige una configuración en "Run and Debug".
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "1. Generar escenarios",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/generar_escenarios.py",
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/bin/python",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "2. Experimento completo (resultados.csv)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/experimento.py",
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/bin/python",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "3. Gráficas y resumen",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/graficas.py",
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/bin/python",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Robotito: Fácil +20 (sí llega)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/robotito.py",
+            "args": ["laberintos/laberinto_Facil_+20.json", "--semilla", "1"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/bin/python",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Robotito: Fácil asignado (se atora)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/robotito.py",
+            "args": ["laberintos/laberinto_Facil.json", "--semilla", "1"],
+            "cwd": "${workspaceFolder}",
+            "python": "${workspaceFolder}/.venv/bin/python",
+            "console": "integratedTerminal"
+        }
+    ]
+}
